@@ -1,7 +1,7 @@
 {
-  "total": 46,
+  "total": 47,
   "code_win": 23,
-  "zodiac_win": 26,
+  "zodiac_win": 27,
   "six_win": 26,
   "history": [
     {
@@ -2487,6 +2487,60 @@
       "code_hit": 0,
       "zodiac_hit": 0,
       "six_hit": 1
+    },
+    {
+      "period": "2026340",
+      "actual_numbers": [
+        24,
+        45,
+        1,
+        26,
+        3,
+        30
+      ],
+      "actual_special": 27,
+      "pred_zodiac": "狗",
+      "pred_top3": [
+        "狗",
+        "蛇",
+        "鸡"
+      ],
+      "pred_six": [
+        "狗",
+        "蛇",
+        "鸡",
+        "牛",
+        "鼠",
+        "兔"
+      ],
+      "pred_codes": [
+        2,
+        3,
+        6,
+        9,
+        10,
+        14,
+        16,
+        17,
+        19,
+        21,
+        22,
+        24,
+        25,
+        26,
+        30,
+        33,
+        38,
+        40,
+        42,
+        43,
+        45,
+        46,
+        47
+      ],
+      "code_hit": 0,
+      "zodiac_hit": 1,
+      "six_hit": 0
     }
   ]
 }
