@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29 07:29:44+08:00",
+  "generated_at": "2026-12-30 04:56:24+08:00",
   "capital_start": 1000,
   "risk": 7,
   "kpi": {
-    "trades": 67,
-    "win_rate": 0.5522388059701493,
-    "total_pnl": 90,
-    "current": 1090
+    "trades": 68,
+    "win_rate": 0.5588235294117647,
+    "total_pnl": 215,
+    "current": 1215
   },
   "rows": [
     {
@@ -977,14 +977,28 @@
     },
     {
       "period": 2026363,
+      "zodiac": "马",
+      "odds": 0.8,
+      "count": 1,
+      "result": "赢",
+      "unit": 156,
+      "stake": 156,
+      "pnl": 125,
+      "capital": 1215,
+      "bet": "马,",
+      "agree": null,
+      "skipped": false
+    },
+    {
+      "period": 2026364,
       "zodiac": "",
       "odds": 0.8,
       "count": 1,
       "result": "开奖中",
-      "unit": 156,
-      "stake": 156,
+      "unit": 174,
+      "stake": 174,
       "pnl": "?",
-      "capital": 1090,
+      "capital": 1215,
       "bet": "马,",
       "agree": null,
       "skipped": false
